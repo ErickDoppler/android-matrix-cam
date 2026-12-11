@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Digital-rain columns: green trails of varying length with a bright
+     glyph block at the head of each. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- trails -->
+    <path android:pathData="M29,34 h6 v26 h-6 Z" android:fillColor="#007A22" />
+    <path android:pathData="M41,26 h6 v42 h-6 Z" android:fillColor="#00B231" />
+    <path android:pathData="M53,38 h6 v20 h-6 Z" android:fillColor="#007A22" />
+    <path android:pathData="M65,28 h6 v36 h-6 Z" android:fillColor="#00B231" />
+    <path android:pathData="M77,36 h6 v24 h-6 Z" android:fillColor="#007A22" />
+    <!-- heads -->
+    <path android:pathData="M29,62 h6 v6 h-6 Z" android:fillColor="#B8FFC8" />
+    <path android:pathData="M41,70 h6 v6 h-6 Z" android:fillColor="#E6FFEC" />
+    <path android:pathData="M53,60 h6 v6 h-6 Z" android:fillColor="#B8FFC8" />
+    <path android:pathData="M65,66 h6 v6 h-6 Z" android:fillColor="#E6FFEC" />
+    <path android:pathData="M77,62 h6 v6 h-6 Z" android:fillColor="#B8FFC8" />
+</vector>
